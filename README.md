@@ -48,5 +48,5 @@ Results are written to `results/`. Timings depend on the machine.
 
 - **E1:** agrees with a sieve on every n ≤ 16,384, including all base-2 Fermat and strong pseudoprimes.
 - **E2:** the chosen r stays within 19% of log² n, far below the proven ⌈log⁵ n⌉ bound.
-- **E3:** a 32-bit prime takes about 47 s with AKS vs about 74 µs with Miller–Rabin; time grows like (log n)^6.1.
+- **E3:** a 32-bit prime takes about 42 s with AKS vs about 64 µs with Miller–Rabin; time grows like (log n)^6.5.
 - **E4:** composites are rejected by the gcd step or the first identity check (a = 1); primes run all checks.
